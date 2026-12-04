@@ -1,0 +1,567 @@
+{
+ "updatedAt": "2026-12-04T00:13:28.356Z",
+ "items": [
+  {
+   "id": "rg:20261204-4-16",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "Tarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-16.pdf",
+   "publishedAt": "2026-12-04",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "rg:20261204-4-17",
+   "source": "rg",
+   "kind": "is",
+   "title": "Personel alım ilanı",
+   "org": "Kuzey Anadolu Kalkınma Ajansı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-17.pdf",
+   "publishedAt": "2026-12-04",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261204-4-20",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli (4/b) personel alım ilanı",
+   "org": "Selçuk Üniversitesi Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-20.pdf",
+   "publishedAt": "2026-12-04",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "osym:3-aralik-2026-2026-icra-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-İcra Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/3-aralik-2026-2026-icra-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "publishedAt": "2026-12-03",
+   "levels": [
+    "lisans"
+   ],
+   "tags": []
+  },
+  {
+   "id": "rg:20261203-4-8",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "Karayolları Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf",
+   "publishedAt": "2026-12-03",
+   "deadline": "2026-12-17",
+   "levels": [
+    "onlisans",
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli",
+    "KPSS P3",
+    "KPSS P93"
+   ]
+  },
+  {
+   "id": "rg:20261203-4-10",
+   "source": "rg",
+   "kind": "is",
+   "title": "Başvuruların değerlendirilmesi- başvurusu kabul edilenlerin ilanı",
+   "org": "İzmir İli Bergama Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-10.pdf",
+   "publishedAt": "2026-12-03",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261203-4-14",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere memur alım ilanı",
+   "org": "Kırşehir İli Mucur Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-14.pdf",
+   "publishedAt": "2026-12-03",
+   "deadline": "2027-02-04",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "osym:2027-kaymakamlik-sinavi-basvurularin-alinmasi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2027-Kaymakamlık: Kılavuz ve Başvuru Bilgileri",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2027-kaymakamlik-sinavi-basvurularin-alinmasi",
+   "publishedAt": "2026-12-01",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Başvuru"
+   ]
+  },
+  {
+   "id": "osym:2027-kaymakamlik-sinavi-basvurularin-alinmasi-20261130141830380",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2027-Kaymakamlık Sınavı: Başvuruların Alınması",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2027-kaymakamlik-sinavi-basvurularin-alinmasi-20261130141830380",
+   "publishedAt": "2026-12-01",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Başvuru"
+   ],
+   "deadline": "2027-01-31"
+  },
+  {
+   "id": "osym:xx-kasim-2026-2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-2026-icra-sinava-giris-belgeleri-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026 Adalet Bakanlığı İcra Müdür ve İcra Müdür Yardımcılarını Seçme Sınavı (2026-İcra): Sınava Giriş Belgeleri Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/xx-kasim-2026-2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-2026-icra-sinava-giris-belgeleri-erisime-acildi",
+   "publishedAt": "2026-11-30",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Giriş belgesi"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026 KPSS Ortaöğretim Sınavı: Branş Bazında Sıralamalar",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar",
+   "publishedAt": "2026-11-27",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "publishedAt": "2026-11-25",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-sonuclari-aciklandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Sonuçları Açıklandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-sonuclari-aciklandi",
+   "publishedAt": "2026-11-25",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-meb-ags-brans-bazinda-siralamalar",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026 MEB-AGS Branş Bazında Sıralamalar",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-meb-ags-brans-bazinda-siralamalar",
+   "publishedAt": "2026-11-20",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-sayistay-eleme-sinavi-sonuclari-aciklandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-Sayıştay Eleme Sınavı Sonuçları Açıklandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-sayistay-eleme-sinavi-sonuclari-aciklandi",
+   "publishedAt": "2026-11-19",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ortaöğretim Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "publishedAt": "2026-11-19",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026 KPSS Ön Lisans Sınavı: Branş Bazında Sıralamalar",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar",
+   "publishedAt": "2026-11-12",
+   "levels": [
+    "onlisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2024-ekpss-brans-bazinda-siralamalarin-guncellenmesi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2024-EKPSS: Branş Bazında Sıralamaların Güncellenmesi",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2024-ekpss-brans-bazinda-siralamalarin-guncellenmesi",
+   "publishedAt": "2026-11-11",
+   "levels": [],
+   "tags": [
+    "EKPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-ekpss-brans-bazinda-siralamalar",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-EKPSS: Branş Bazında Sıralamalar",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-ekpss-brans-bazinda-siralamalar",
+   "publishedAt": "2026-11-11",
+   "levels": [],
+   "tags": [
+    "EKPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-lisans-sinavi-brans-bazinda-siralamalar",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026 KPSS Lisans Sınavı: Branş Bazında Sıralamalar",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-brans-bazinda-siralamalar",
+   "publishedAt": "2026-11-04",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı: Temel Soru Kitapçıkları ve Cevap Anahtarları Yayımlandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
+   "publishedAt": "2026-11-01",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-temel-soru-kitapciklari-ve-cevap-anahtarlari-10",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Temel Soru Kitapçıkları ve Cevap Anahtarları (% 10)",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-temel-soru-kitapciklari-ve-cevap-anahtarlari-10",
+   "publishedAt": "2026-11-01",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-dhbt-2026-dus-2-donem-sinavi-ile-2026-sts-dis-hekimligi-2-donem-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS DHBT, 2026-DUS 2. Dönem Sınavı ile 2026-STS Diş Hekimliği 2. Dönem Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-dhbt-2026-dus-2-donem-sinavi-ile-2026-sts-dis-hekimligi-2-donem-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "publishedAt": "2026-10-30",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "osym:2026-sayistay-eleme-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-Sayıştay Eleme Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-sayistay-eleme-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "publishedAt": "2026-10-30",
+   "levels": [
+    "lisans"
+   ],
+   "tags": []
+  },
+  {
+   "id": "osym:2026-kpss-on-lisans-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ön Lisans Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "publishedAt": "2026-10-30",
+   "levels": [
+    "onlisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-on-lisans-sinavi-sinav-sonuclari-aciklandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ön Lisans Sınavı: Sınav Sonuçları Açıklandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-sinav-sonuclari-aciklandi",
+   "publishedAt": "2026-10-30",
+   "levels": [
+    "onlisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-sayistay-eleme-sinava-giris-belgeleri-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-Sayıştay Eleme: Sınava Giriş Belgeleri Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-sayistay-eleme-sinava-giris-belgeleri-erisime-acildi",
+   "publishedAt": "2026-10-26",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Giriş belgesi"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-10",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ortaöğretim Sınavı Temel Soru Kitapçığı ve Cevap Anahtarı (%10)",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-10",
+   "publishedAt": "2026-10-25",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ortaöğretim Sınavı: Temel Soru Kitapçığı ve Cevap Anahtarı Yayımlandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
+   "publishedAt": "2026-10-25",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-ortaogretim-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ortaöğretim Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "publishedAt": "2026-10-22",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinava-giris-belgeleri-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT): Sınava Giriş Belgeleri Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinava-giris-belgeleri-erisime-acildi",
+   "publishedAt": "2026-10-22",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Giriş belgesi"
+   ]
+  },
+  {
+   "id": "osym:2026-icra-kilavuz-ve-basvuru-bilgileri",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-İcra: Kılavuz ve Başvuru Bilgileri",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-icra-kilavuz-ve-basvuru-bilgileri",
+   "publishedAt": "2026-10-20",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Başvuru"
+   ]
+  },
+  {
+   "id": "osym:2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-basvurularin-alinmasi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026 Adalet Bakanlığı İcra Müdür ve İcra Müdür Yardımcılarını Seçme Sınavı: Başvuruların Alınması",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-basvurularin-alinmasi",
+   "publishedAt": "2026-10-20",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Başvuru"
+   ],
+   "deadline": "2026-12-05"
+  },
+  {
+   "id": "osym:2026-kpss-ortaogretim-sinavi-sinava-giris-belgeleri-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ortaöğretim Sınavı: Sınava Giriş Belgeleri Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-sinava-giris-belgeleri-erisime-acildi",
+   "publishedAt": "2026-10-14",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Giriş belgesi"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Lisans Sınavı (Genel Yetenek-Genel Kültür ve Alan Bilgisi): Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "publishedAt": "2026-10-07",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-lisans-sinavi-sonuclarina-iliskin-sayisal-bilgiler",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Lisans Sınavı Sonuçlarına İlişkin Sayısal Bilgiler",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-sonuclarina-iliskin-sayisal-bilgiler",
+   "publishedAt": "2026-10-07",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-sinav-sonuclari-aciklandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Lisans Sınavı (Genel Yetenek-Genel Kültür ve Alan Bilgisi): Sınav Sonuçları Açıklandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-sinav-sonuclari-aciklandi",
+   "publishedAt": "2026-10-07",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "kpss-collector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ÖSYM duyurularını ve Resmî Gazete personel ilanlarını okuyup data/feed.json üretir.",
+  "scripts": {
+    "collect": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "unpdf": "^2.2.3"
+  }
+}
