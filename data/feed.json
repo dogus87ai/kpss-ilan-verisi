@@ -1,6 +1,65 @@
 {
- "updatedAt": "2026-12-04T07:08:20.889Z",
+ "updatedAt": "2026-12-04T23:07:44.954Z",
  "items": [
+  {
+   "id": "rg:20261205-4-12",
+   "source": "rg",
+   "kind": "is",
+   "title": "Başvuruların değerlendirilmesi - başvurusu kabul edilenlerin ilanı",
+   "org": "Kırşehir İli Mucur Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-12.pdf",
+   "publishedAt": "2026-12-05",
+   "levels": [],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "rg:20261205-4-14",
+   "source": "rg",
+   "kind": "is",
+   "title": "Personel alım ilanı",
+   "org": "Ankara Kalkınma Ajansı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-14.pdf",
+   "publishedAt": "2026-12-05",
+   "deadline": "2027-01-20",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "KPSS P3"
+   ]
+  },
+  {
+   "id": "rg:20261205-4-15",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere zabıta memuru alım ilanı",
+   "org": "Bolu İli Gerede Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-15.pdf",
+   "publishedAt": "2026-12-05",
+   "deadline": "2027-01-08",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "rg:20261205-4-16",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf",
+   "publishedAt": "2026-12-05",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
   {
    "id": "rg:20261204-4-16",
    "source": "rg",
@@ -36,6 +95,21 @@
    "levels": [],
    "tags": [
     "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "osym:2026-meb-ags-yeniden-degerlendirme-sonuclari",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-MEB-AGS: Yeniden Değerlendirme Sonuçları",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-meb-ags-yeniden-degerlendirme-sonuclari",
+   "publishedAt": "2026-12-04",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Sonuç"
    ]
   },
   {
