@@ -4,7 +4,7 @@ import { test } from 'node:test';
 
 import * as osym from '../src/osym.mjs';
 import * as rg from '../src/resmigazete.mjs';
-import { detectLevels, findDates, guessDeadline } from '../src/util.mjs';
+import { detectLevels, extractScoreRules, findDates, guessDeadline } from '../src/util.mjs';
 
 const fx = (n) => readFileSync(new URL(`./fixtures/${n}`, import.meta.url), 'utf8');
 
@@ -62,4 +62,21 @@ test('tarih ve öğrenim yardımcıları', () => {
   assert.equal(guessDeadline('Başvuru 01.01.2020 tarihinde', '2026-12-10'), undefined);
   assert.deepEqual(detectLevels('lisans mezunu olmak, KPSS P3 puanı').levels, ['lisans']);
   assert.deepEqual(detectLevels('önlisans mezunları').levels, ['onlisans']);
+});
+
+test('KPSS puan şartı ilan metninden okunur', () => {
+  const ex = (s) => extractScoreRules(s);
+  assert.deepEqual(ex('2024 yılı Kamu Personel Seçme Sınavı KPSS (B) grubu P3 puan türünden 70 ve üzeri puan almış olmak.'), [{ type: 'P3', min: 70 }]);
+  assert.deepEqual(ex('KPSSP93 puan türünden en az 60 puan almış olmak, ortaöğretim mezunları için KPSSP94 puan türünden en az 55 puan'), [
+    { type: 'P93', min: 60 },
+    { type: 'P94', min: 55 },
+  ]);
+  assert.deepEqual(ex('Lisans mezunları için KPSS P3 puanının 75 (yetmiş beş) ve üzeri olması gerekmektedir.'), [{ type: 'P3', min: 75 }]);
+  assert.deepEqual(ex('en az 65 puan almış olmak (KPSS-P3).'), [{ type: 'P3', min: 65 }]);
+  assert.deepEqual(ex('Başvurularda KPSS P3 puanı esas alınacaktır. Başvuru 18.12.2026 tarihinde sona erer.'), [{ type: 'P3' }]);
+  // Farklı kadrolarda farklı sınır: en düşüğü
+  assert.deepEqual(ex('Mühendis için KPSS P3 puan türünden en az 80 puan. Tekniker için KPSS P3 puan türünden en az 70 puan.'), [{ type: 'P3', min: 70 }]);
+  // 2026 gibi yıllar ve saçma değerler alt sınır sayılmaz
+  assert.deepEqual(ex('KPSS P3 puanı 2026 yılı sınavından alınmış olmalıdır'), [{ type: 'P3' }]);
+  assert.deepEqual(ex('Sürekli işçi alınacaktır.'), []);
 });

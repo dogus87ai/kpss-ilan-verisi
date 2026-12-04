@@ -88,3 +88,44 @@ export function detectLevels(text) {
 }
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * İlan metninden KPSS puan şartlarını çıkarır: [{ type: 'P3', min: 70 }, { type: 'P93' }].
+ * Puan türünün hemen ardından (ya da hemen önünden) gelen "en az 70", "70 ve üzeri",
+ * "70 (yetmiş) ve üzeri", "70 puan ve üzeri" gibi ifadeler alt sınır sayılır.
+ * Alt sınır bulunamayan türler min olmadan döner. Aynı tür birden çok kez geçerse en düşük alt sınır alınır
+ * (ilanda farklı kadrolar için farklı sınırlar olabilir; en düşük sınır "başvurabilir mi" sorusu için doğru olandır).
+ */
+export function extractScoreRules(text) {
+  const found = new Map(); // type -> min | null
+  const re = /\bKPSS\s*[-–(]?\s*(?:\(?[AB]\)?\s*grubu\s*)?(P\d{1,3})\b|\b(P\d{1,3})\s*(?:puan|\))/g;
+  const num = '(\\d{2}(?:[.,]\\d{1,5})?)';
+  const after = [
+    new RegExp(`^[^.;]{0,90}?en az\\s*${num}`, 'i'),
+    new RegExp(`^[^.;]{0,90}?${num}\\s*(?:\\([^)]{1,40}\\)\\s*)?(?:puan\\s*)?(?:ve|veya)\\s*(?:üzeri|üstü|daha fazla)`, 'i'),
+    new RegExp(`^[^.;]{0,60}?(?:asgari|taban puanı?|alt sınırı?)\\s*:?\\s*${num}`, 'i'),
+  ];
+  const before = new RegExp(`(?:en az|asgari)\\s*${num}\\s*(?:\\([^)]{1,40}\\)\\s*)?puan[^.;]{0,25}$`, 'i');
+  let m;
+  while ((m = re.exec(text))) {
+    const type = (m[1] || m[2]).toUpperCase();
+    let min = null;
+    const tail = text.slice(m.index + m[0].length, m.index + m[0].length + 160);
+    for (const r of after) {
+      const x = tail.match(r);
+      if (x) {
+        min = parseFloat(x[1].replace(',', '.'));
+        break;
+      }
+    }
+    if (min === null) {
+      const x = text.slice(Math.max(0, m.index - 80), m.index).match(before);
+      if (x) min = parseFloat(x[1].replace(',', '.'));
+    }
+    if (min !== null && (min < 40 || min > 100)) min = null;
+    const prev = found.get(type);
+    if (prev === undefined) found.set(type, min);
+    else if (min !== null && (prev === null || min < prev)) found.set(type, min);
+  }
+  return [...found].map(([type, min]) => (min === null ? { type } : { type, min }));
+}

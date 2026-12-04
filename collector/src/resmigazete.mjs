@@ -2,7 +2,7 @@
 // Adres (3 Aralık 2026'da doğrulandı): /ilanlar/eskiilanlar/YYYY/MM/YYYYMMDD-4.htm, windows-1254
 // Sayfada her kurum için bir PDF bağlantısı var: <a href="20261204-4-12.pdf">Adalet Bakanlığından:</a>
 // Personel ilanı olup olmadığı ancak PDF metninden anlaşılıyor.
-import { detectLevels, guessDeadline, stripTags, trLower } from './util.mjs';
+import { detectLevels, extractScoreRules, guessDeadline, stripTags, trLower } from './util.mjs';
 
 export const RG_BASE = 'https://www.resmigazete.gov.tr';
 
@@ -72,6 +72,7 @@ export function toFeedItem(entry, text, publishedAt) {
   const c = classifyRgText(text);
   if (!c) return null;
   const { levels, ptypes } = detectLevels(text);
+  const hasKpss = /kpss/i.test(text);
   return {
     id: `rg:${entry.file.replace(/\.pdf$/i, '')}`,
     source: 'rg',
@@ -83,5 +84,7 @@ export function toFeedItem(entry, text, publishedAt) {
     deadline: guessDeadline(text, publishedAt),
     levels,
     tags: [...c.tags, ...ptypes.map((p) => `KPSS ${p}`)].filter((v, i, a) => a.indexOf(v) === i).slice(0, 5),
+    // KPSS geçen ilanlarda her zaman yazılır (boş olabilir); uygulama alanın varlığına göre "puan şartı okundu" der.
+    ...(hasKpss ? { scores: extractScoreRules(text) } : {}),
   };
 }

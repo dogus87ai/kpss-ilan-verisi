@@ -87,8 +87,11 @@ async function collectRg(known) {
     console.log(`Resmî Gazete ${day}: ${entries.length} ilan`);
     for (const e of entries) {
       const id = `rg:${e.file.replace(/\.pdf$/i, '')}`;
-      if (known.has(id)) {
-        if (known.get(id)) items.push(known.get(id));
+      const prev = known.get(id);
+      // Puan şartı alanı eklenmeden önce kaydedilmiş KPSS ilanlarını bir kez yeniden oku
+      const needsScores = prev && prev.tags?.includes('KPSS') && !('scores' in prev);
+      if (known.has(id) && !needsScores) {
+        if (prev) items.push(prev);
         continue;
       }
       try {
