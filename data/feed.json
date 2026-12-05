@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:07:44.954Z",
+ "updatedAt": "2026-12-05T13:06:42.856Z",
  "items": [
   {
    "id": "rg:20261205-4-12",
@@ -58,6 +58,36 @@
    "levels": [],
    "tags": [
     "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "osym:2026-icra-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-İcra: Temel Soru Kitapçığı ve Cevap Anahtarı Yayımlandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-icra-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
+   "publishedAt": "2026-12-05",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2024-icra-temel-soru-kitapcigi-ve-cevap-anahtarinin-yayimlanmasi-10",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-İcra: Temel Soru Kitapçığı ve Cevap Anahtarının Yayımlanması (% 10)",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2024-icra-temel-soru-kitapcigi-ve-cevap-anahtarinin-yayimlanmasi-10",
+   "publishedAt": "2026-12-05",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Cevaplar"
    ]
   },
   {
