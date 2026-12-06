@@ -1,6 +1,44 @@
 {
- "updatedAt": "2026-12-06T13:01:09.805Z",
+ "updatedAt": "2026-12-06T22:44:48.599Z",
  "items": [
+  {
+   "id": "rg:20261207-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "Müfettiş yardımcılığı giriş sınavı ilanı",
+   "org": "Karayolları Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-1.pdf",
+   "publishedAt": "2026-12-07",
+   "deadline": "2026-12-18",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Müfettiş / Denetçi",
+    "KPSS P2",
+    "KPSS P48"
+   ]
+  },
+  {
+   "id": "rg:20261207-4-2",
+   "source": "rg",
+   "kind": "is",
+   "title": "Tarım ve orman uzman yardımcılığı yarışma sınav ilanı",
+   "org": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-2.pdf",
+   "publishedAt": "2026-12-07",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Uzman Yardımcısı",
+    "KPSS P3",
+    "KPSS P12",
+    "KPSS P14"
+   ]
+  },
   {
    "id": "rg:20261205-4-12",
    "source": "rg",
