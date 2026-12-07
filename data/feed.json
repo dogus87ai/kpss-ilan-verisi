@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:44:48.599Z",
+ "updatedAt": "2026-12-07T14:53:03.879Z",
  "items": [
   {
    "id": "rg:20261207-4-1",
@@ -655,54 +655,6 @@
    "tags": [
     "KPSS",
     "Giriş belgesi"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Lisans Sınavı (Genel Yetenek-Genel Kültür ve Alan Bilgisi): Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
-   "publishedAt": "2026-10-07",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "KPSS",
-    "Cevaplar"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-lisans-sinavi-sonuclarina-iliskin-sayisal-bilgiler",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Lisans Sınavı Sonuçlarına İlişkin Sayısal Bilgiler",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-sonuclarina-iliskin-sayisal-bilgiler",
-   "publishedAt": "2026-10-07",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "KPSS",
-    "Sonuç"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-sinav-sonuclari-aciklandi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Lisans Sınavı (Genel Yetenek-Genel Kültür ve Alan Bilgisi): Sınav Sonuçları Açıklandı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-ve-alan-bilgisi-sinav-sonuclari-aciklandi",
-   "publishedAt": "2026-10-07",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "KPSS",
-    "Sonuç"
    ]
   }
  ]
