@@ -1,6 +1,74 @@
 {
- "updatedAt": "2026-12-09T17:45:02.703Z",
+ "updatedAt": "2026-12-10T06:13:02.237Z",
  "items": [
+  {
+   "id": "rg:20261210-4-13",
+   "source": "rg",
+   "kind": "is",
+   "title": "4/b sözleşmeli personel alım ilanı",
+   "org": "Bursa Teknik Üniversitesi Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-13.pdf",
+   "publishedAt": "2026-12-10",
+   "deadline": "2027-01-06",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli",
+    "KPSS P94"
+   ]
+  },
+  {
+   "id": "rg:20261210-4-16",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere sözleşmeli personel alım ilanı",
+   "org": "Karabük İli Safranbolu Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-16.pdf",
+   "publishedAt": "2026-12-10",
+   "deadline": "2027-01-27",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "rg:20261210-4-17",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere zabıta memuru alım ilanı",
+   "org": "Niğde İli Bozköy Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-17.pdf",
+   "publishedAt": "2026-12-10",
+   "deadline": "2027-01-20",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "rg:20261210-4-18",
+   "source": "rg",
+   "kind": "is",
+   "title": "Nükleer düzenleme kurumu personel alımı giriş sınavı ilanı",
+   "org": "Nükleer Düzenleme Kurumu",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-18.pdf",
+   "publishedAt": "2026-12-10",
+   "deadline": "2026-12-31",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "KPSS P3"
+   ]
+  },
   {
    "id": "rg:20261209-4-7",
    "source": "rg",
