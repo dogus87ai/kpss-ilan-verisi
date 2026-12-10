@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T06:13:02.237Z",
+ "updatedAt": "2026-12-10T19:23:46.236Z",
  "items": [
   {
    "id": "rg:20261210-4-13",
@@ -68,6 +68,23 @@
     "KPSS",
     "KPSS P3"
    ]
+  },
+  {
+   "id": "osym:2027-kaymakamlik-on-basvuru-sonuclarinin-aciklanmasi-ve-nihai-basvurularin-alinmasi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2027-Kaymakamlık: Ön Başvuru Sonuçlarının Açıklanması ve Nihai Başvuruların Alınması",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2027-kaymakamlik-on-basvuru-sonuclarinin-aciklanmasi-ve-nihai-basvurularin-alinmasi",
+   "publishedAt": "2026-12-10",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Başvuru",
+    "Sonuç"
+   ],
+   "deadline": "2027-01-31"
   },
   {
    "id": "rg:20261209-4-7",
