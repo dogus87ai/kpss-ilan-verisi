@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T20:37:00.028Z",
+ "updatedAt": "2026-12-12T08:09:00.231Z",
  "items": [
+  {
+   "id": "rg:20261212-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "Süre uzatım ilanı",
+   "org": "İçişleri Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-1.pdf",
+   "publishedAt": "2026-12-12",
+   "deadline": "2026-12-18",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
   {
    "id": "rg:20261211-4-13",
    "source": "rg",
