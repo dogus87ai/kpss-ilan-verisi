@@ -1,6 +1,99 @@
 {
- "updatedAt": "2026-12-13T18:56:05.738Z",
+ "updatedAt": "2026-12-14T06:18:20.545Z",
  "items": [
+  {
+   "id": "rg:20261214-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli (4/b) personel alım ilanı",
+   "org": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-1.pdf",
+   "publishedAt": "2026-12-14",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "rg:20261214-4-3",
+   "source": "rg",
+   "kind": "is",
+   "title": "Personel alım ilanı",
+   "org": "İpekyolu Kalkınma Ajansı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-3.pdf",
+   "publishedAt": "2026-12-14",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261214-4-4",
+   "source": "rg",
+   "kind": "is",
+   "title": "2026 yılı 76 adet sözleşmeli koruma ve güvenlik görevlisi (silahlı) alım ilanı",
+   "org": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf",
+   "publishedAt": "2026-12-14",
+   "deadline": "2026-12-28",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli",
+    "KPSS P94"
+   ]
+  },
+  {
+   "id": "rg:20261214-4-5",
+   "source": "rg",
+   "kind": "is",
+   "title": "İşçi (engelli ve eski hükümlü/tmy) alım ilanı",
+   "org": "TCDD İşletmesi Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-5.pdf",
+   "publishedAt": "2026-12-14",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261214-4-7",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "Atatürk Üniversitesi Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf",
+   "publishedAt": "2026-12-14",
+   "deadline": "2026-12-28",
+   "levels": [
+    "ortaogretim",
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli",
+    "KPSS P3",
+    "KPSS P94"
+   ]
+  },
+  {
+   "id": "rg:20261214-4-8",
+   "source": "rg",
+   "kind": "is",
+   "title": "Nun 4/b maddesi) alım ilanı",
+   "org": "Gazi Üniversitesi Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf",
+   "publishedAt": "2026-12-14",
+   "deadline": "2026-12-29",
+   "levels": [
+    "ortaogretim",
+    "onlisans",
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli",
+    "Bilişim"
+   ]
+  },
   {
    "id": "rg:20261212-4-1",
    "source": "rg",
@@ -880,22 +973,6 @@
     "Başvuru"
    ],
    "deadline": "2026-12-05"
-  },
-  {
-   "id": "osym:2026-kpss-ortaogretim-sinavi-sinava-giris-belgeleri-erisime-acildi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Ortaöğretim Sınavı: Sınava Giriş Belgeleri Erişime Açıldı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-sinava-giris-belgeleri-erisime-acildi",
-   "publishedAt": "2026-10-14",
-   "levels": [
-    "ortaogretim"
-   ],
-   "tags": [
-    "KPSS",
-    "Giriş belgesi"
-   ]
   }
  ]
 }
