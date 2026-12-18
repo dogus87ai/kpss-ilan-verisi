@@ -1,6 +1,56 @@
 {
- "updatedAt": "2026-12-17T20:27:19.014Z",
+ "updatedAt": "2026-12-18T10:25:02.292Z",
  "items": [
+  {
+   "id": "rg:20261218-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "Hazine ve maliye müfettiş yardımcılığı giriş sınavı ilanı",
+   "org": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
+   "publishedAt": "2026-12-18",
+   "deadline": "2027-01-15",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Müfettiş / Denetçi",
+    "KPSS P48"
+   ]
+  },
+  {
+   "id": "rg:20261218-4-4",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere memur alım ilanı",
+   "org": "Adıyaman Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
+   "publishedAt": "2026-12-18",
+   "deadline": "2027-02-08",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "rg:20261218-4-8",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere itfaiye eri alım ilanı",
+   "org": "Mersin Büyükşehir Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
+   "publishedAt": "2026-12-18",
+   "deadline": "2027-02-19",
+   "levels": [
+    "onlisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
   {
    "id": "rg:20261217-4-3",
    "source": "rg",
