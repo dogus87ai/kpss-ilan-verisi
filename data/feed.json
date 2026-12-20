@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-19T19:42:01.597Z",
+ "updatedAt": "2026-12-20T09:58:56.977Z",
  "items": [
+  {
+   "id": "rg:20261220-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "8. dönem paem sivil kaynaklı adayların giriş sınavı ilanı",
+   "org": "Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-1.pdf",
+   "publishedAt": "2026-12-20",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "KPSS P3"
+   ]
+  },
+  {
+   "id": "rg:20261220-4-2",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere zabıta memuru alım ilanı",
+   "org": "İstanbul İli Kadıköy Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
+   "publishedAt": "2026-12-20",
+   "deadline": "2027-03-19",
+   "levels": [
+    "onlisans",
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
   {
    "id": "rg:20261219-4-11",
    "source": "rg",
@@ -1164,37 +1197,6 @@
     "KPSS",
     "Giriş belgesi"
    ]
-  },
-  {
-   "id": "osym:2026-icra-kilavuz-ve-basvuru-bilgileri",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-İcra: Kılavuz ve Başvuru Bilgileri",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-icra-kilavuz-ve-basvuru-bilgileri",
-   "publishedAt": "2026-10-20",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "Başvuru"
-   ]
-  },
-  {
-   "id": "osym:2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-basvurularin-alinmasi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026 Adalet Bakanlığı İcra Müdür ve İcra Müdür Yardımcılarını Seçme Sınavı: Başvuruların Alınması",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-basvurularin-alinmasi",
-   "publishedAt": "2026-10-20",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "Başvuru"
-   ],
-   "deadline": "2026-12-05"
   }
  ]
 }
