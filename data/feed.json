@@ -1,6 +1,37 @@
 {
- "updatedAt": "2026-12-21T11:38:13.254Z",
+ "updatedAt": "2026-12-21T22:55:24.423Z",
  "items": [
+  {
+   "id": "rg:20261222-4-3",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sürekli işçi alım ilanı",
+   "org": "Sağlık Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-3.pdf",
+   "publishedAt": "2026-12-22",
+   "levels": [],
+   "tags": [
+    "İşçi"
+   ]
+  },
+  {
+   "id": "rg:20261222-4-5",
+   "source": "rg",
+   "kind": "is",
+   "title": "Müfettiş yardımcılığı giriş sınavı ilanı",
+   "org": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
+   "publishedAt": "2026-12-22",
+   "deadline": "2027-02-12",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Müfettiş / Denetçi",
+    "KPSS P48"
+   ]
+  },
   {
    "id": "osym:2026-sayistay-baskanligi-sayistay-denetci-yardimcisi-adayligi-yazili-sinavi-sinava-giris-belgeleri-erisime-acildi",
    "source": "osym",
