@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T21:14:44.068Z",
+ "updatedAt": "2026-12-25T11:25:19.657Z",
  "items": [
   {
    "id": "rg:20261225-4-7",
@@ -97,6 +97,36 @@
    "levels": [],
    "tags": [
     "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "osym:2026-icra-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-İcra Sınavı Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-icra-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+   "publishedAt": "2026-12-25",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-icra-sinavi-sinav-sonuclari-aciklandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-İcra Sınavı Sınav Sonuçları Açıklandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-icra-sinavi-sinav-sonuclari-aciklandi",
+   "publishedAt": "2026-12-25",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "Sonuç"
    ]
   },
   {
@@ -1457,38 +1487,6 @@
    ],
    "tags": [
     "Giriş belgesi"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-10",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Ortaöğretim Sınavı Temel Soru Kitapçığı ve Cevap Anahtarı (%10)",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-10",
-   "publishedAt": "2026-10-25",
-   "levels": [
-    "ortaogretim"
-   ],
-   "tags": [
-    "KPSS",
-    "Cevaplar"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Ortaöğretim Sınavı: Temel Soru Kitapçığı ve Cevap Anahtarı Yayımlandı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
-   "publishedAt": "2026-10-25",
-   "levels": [
-    "ortaogretim"
-   ],
-   "tags": [
-    "KPSS",
-    "Cevaplar"
    ]
   }
  ]
