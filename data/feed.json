@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-25T11:25:19.657Z",
+ "updatedAt": "2026-12-25T21:15:50.007Z",
  "items": [
+  {
+   "id": "rg:20261226-4-11",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere memur alım ilanı",
+   "org": "Erzurum İli Pazaryolu Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-11.pdf",
+   "publishedAt": "2026-12-26",
+   "deadline": "2027-02-03",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "rg:20261226-4-12",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere memur alım ilanı",
+   "org": "İzmir İli Dikili Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf",
+   "publishedAt": "2026-12-26",
+   "deadline": "2027-02-10",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
+  {
+   "id": "rg:20261226-4-13",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere memur alım ilanı",
+   "org": "Tekirdağ Büyükşehir Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
+   "publishedAt": "2026-12-26",
+   "deadline": "2027-02-05",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS"
+   ]
+  },
   {
    "id": "rg:20261225-4-7",
    "source": "rg",
