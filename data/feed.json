@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T21:15:50.007Z",
+ "updatedAt": "2026-12-26T10:52:55.340Z",
  "items": [
   {
    "id": "rg:20261226-4-11",
@@ -1520,21 +1520,6 @@
    "tags": [
     "KPSS",
     "Sonuç"
-   ]
-  },
-  {
-   "id": "osym:2026-sayistay-eleme-sinava-giris-belgeleri-erisime-acildi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-Sayıştay Eleme: Sınava Giriş Belgeleri Erişime Açıldı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-sayistay-eleme-sinava-giris-belgeleri-erisime-acildi",
-   "publishedAt": "2026-10-26",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "Giriş belgesi"
    ]
   }
  ]
