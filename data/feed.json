@@ -1,6 +1,64 @@
 {
- "updatedAt": "2026-12-28T12:54:08.464Z",
+ "updatedAt": "2026-12-29T00:35:06.215Z",
  "items": [
+  {
+   "id": "rg:20261229-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "Milli saraylar uzman yardımcılığı giriş sınavı ilanı",
+   "org": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-1.pdf",
+   "publishedAt": "2026-12-29",
+   "deadline": "2027-01-31",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Uzman Yardımcısı",
+    "KPSS P32",
+    "KPSS P3"
+   ]
+  },
+  {
+   "id": "rg:20261229-4-3",
+   "source": "rg",
+   "kind": "is",
+   "title": "Hazine ve maliye uzman yardımcılığı giriş sınavı ilanı",
+   "org": "Hazine ve Maliye Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-3.pdf",
+   "publishedAt": "2026-12-29",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261229-4-4",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sondör yeterlik belgesi sınav ilanı",
+   "org": "Tarım ve Orman Bakanlığı Devlet Su İşleri Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-4.pdf",
+   "publishedAt": "2026-12-29",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261229-4-14",
+   "source": "rg",
+   "kind": "is",
+   "title": "İlk defa atanmak üzere sözleşmeli personel alım ilanı",
+   "org": "Yozgat İli Çandır Belediye Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-14.pdf",
+   "publishedAt": "2026-12-29",
+   "deadline": "2027-02-04",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli"
+   ]
+  },
   {
    "id": "osym:kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
    "source": "osym",
