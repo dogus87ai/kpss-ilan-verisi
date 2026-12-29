@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T00:35:06.215Z",
+ "updatedAt": "2026-12-29T12:08:52.896Z",
  "items": [
   {
    "id": "rg:20261229-4-1",
@@ -57,6 +57,35 @@
    "tags": [
     "KPSS",
     "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "osym:kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+   "publishedAt": "2026-12-29",
+   "levels": [],
+   "tags": [
+    "KPSS",
+    "Başvuru",
+    "Tercih"
+   ]
+  },
+  {
+   "id": "osym:kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "publishedAt": "2026-12-29",
+   "levels": [],
+   "tags": [
+    "KPSS",
+    "Tercih"
    ]
   },
   {
