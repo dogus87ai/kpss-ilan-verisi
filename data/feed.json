@@ -1,6 +1,80 @@
 {
- "updatedAt": "2026-12-29T12:08:52.896Z",
+ "updatedAt": "2026-12-29T22:09:19.626Z",
  "items": [
+  {
+   "id": "rg:20261230-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "Uzman yardımcısı alım ilanı",
+   "org": "Millî Savunma Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-1.pdf",
+   "publishedAt": "2026-12-30",
+   "levels": [],
+   "tags": [
+    "Uzman Yardımcısı"
+   ]
+  },
+  {
+   "id": "rg:20261230-4-2",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "Sağlık Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-2.pdf",
+   "publishedAt": "2026-12-30",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "rg:20261230-4-3",
+   "source": "rg",
+   "kind": "is",
+   "title": "Personel alım ilanı",
+   "org": "Ticaret Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-3.pdf",
+   "publishedAt": "2026-12-30",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261230-4-4",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sınai mülkiyet uzman yardımcısı kadrolarına giriş sınavı ilanı",
+   "org": "Türk Patent ve Marka Kurumu",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-4.pdf",
+   "publishedAt": "2026-12-30",
+   "levels": [],
+   "tags": [
+    "Uzman Yardımcısı"
+   ]
+  },
+  {
+   "id": "rg:20261230-4-5",
+   "source": "rg",
+   "kind": "is",
+   "title": "Personel giriş sınavı ilanı",
+   "org": "Güney Ege Kalkınma Ajansı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-5.pdf",
+   "publishedAt": "2026-12-30",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261230-4-41",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "Malatya Turgut Özal Üniversitesi Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-41.pdf",
+   "publishedAt": "2026-12-30",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
   {
    "id": "rg:20261229-4-1",
    "source": "rg",
