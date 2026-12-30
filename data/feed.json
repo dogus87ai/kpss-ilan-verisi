@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T22:09:19.626Z",
+ "updatedAt": "2026-12-30T11:41:23.161Z",
  "items": [
   {
    "id": "rg:20261230-4-1",
@@ -73,6 +73,20 @@
    "levels": [],
    "tags": [
     "Sözleşmeli"
+   ]
+  },
+  {
+   "id": "osym:kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
+   "publishedAt": "2026-12-30",
+   "levels": [],
+   "tags": [
+    "KPSS",
+    "Tercih"
    ]
   },
   {
@@ -159,6 +173,21 @@
    "levels": [],
    "tags": [
     "KPSS",
+    "Tercih"
+   ]
+  },
+  {
+   "id": "osym:kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar-2",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar-2",
+   "publishedAt": "2026-12-29",
+   "levels": [],
+   "tags": [
+    "KPSS",
+    "Başvuru",
     "Tercih"
    ]
   },
@@ -1762,66 +1791,6 @@
    "tags": [
     "KPSS",
     "Cevaplar"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-dhbt-2026-dus-2-donem-sinavi-ile-2026-sts-dis-hekimligi-2-donem-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS DHBT, 2026-DUS 2. Dönem Sınavı ile 2026-STS Diş Hekimliği 2. Dönem Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-dhbt-2026-dus-2-donem-sinavi-ile-2026-sts-dis-hekimligi-2-donem-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
-   "publishedAt": "2026-10-30",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "KPSS"
-   ]
-  },
-  {
-   "id": "osym:2026-sayistay-eleme-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-Sayıştay Eleme Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-sayistay-eleme-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
-   "publishedAt": "2026-10-30",
-   "levels": [
-    "lisans"
-   ],
-   "tags": []
-  },
-  {
-   "id": "osym:2026-kpss-on-lisans-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Ön Lisans Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
-   "publishedAt": "2026-10-30",
-   "levels": [
-    "onlisans"
-   ],
-   "tags": [
-    "KPSS",
-    "Cevaplar"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-on-lisans-sinavi-sinav-sonuclari-aciklandi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Ön Lisans Sınavı: Sınav Sonuçları Açıklandı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-sinav-sonuclari-aciklandi",
-   "publishedAt": "2026-10-30",
-   "levels": [
-    "onlisans"
-   ],
-   "tags": [
-    "KPSS",
-    "Sonuç"
    ]
   }
  ]
