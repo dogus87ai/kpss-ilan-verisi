@@ -1,6 +1,105 @@
 {
- "updatedAt": "2026-12-30T21:59:00.592Z",
+ "updatedAt": "2026-12-31T12:08:39.748Z",
  "items": [
+  {
+   "id": "rg:20261231-4-1",
+   "source": "rg",
+   "kind": "is",
+   "title": "Kadrolu personel alım ilanı",
+   "org": "Danıştay Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-1.pdf",
+   "publishedAt": "2026-12-31",
+   "deadline": "2027-01-15",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "KPSS P94"
+   ]
+  },
+  {
+   "id": "rg:20261231-4-2",
+   "source": "rg",
+   "kind": "is",
+   "title": "Yükseköğretim kurulu uzman yardımcısı alım ilanı",
+   "org": "Yükseköğretim Kurulu Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-2.pdf",
+   "publishedAt": "2026-12-31",
+   "deadline": "2027-02-24",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Uzman Yardımcısı"
+   ]
+  },
+  {
+   "id": "rg:20261231-4-3",
+   "source": "rg",
+   "kind": "is",
+   "title": "Tika uzman yardımcılığı giriş sınavı ilanı",
+   "org": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığından (TİKA)",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-3.pdf",
+   "publishedAt": "2026-12-31",
+   "levels": [],
+   "tags": []
+  },
+  {
+   "id": "rg:20261231-4-5",
+   "source": "rg",
+   "kind": "is",
+   "title": "Doğa koruma ve milli parklar uzman yardımcılığı giriş sınavı ilanı",
+   "org": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf",
+   "publishedAt": "2026-12-31",
+   "deadline": "2027-01-13",
+   "levels": [
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Uzman Yardımcısı",
+    "KPSS P4",
+    "KPSS P14",
+    "KPSS P19"
+   ]
+  },
+  {
+   "id": "rg:20261231-4-49",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "İnönü Üniversitesi Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-49.pdf",
+   "publishedAt": "2026-12-31",
+   "deadline": "2027-01-14",
+   "levels": [
+    "ortaogretim",
+    "onlisans",
+    "lisans"
+   ],
+   "tags": [
+    "KPSS",
+    "Sözleşmeli",
+    "KPSS P93",
+    "KPSS P94"
+   ]
+  },
+  {
+   "id": "rg:20261231-4-50",
+   "source": "rg",
+   "kind": "is",
+   "title": "Sözleşmeli personel alım ilanı",
+   "org": "İzmir Demokrasi Üniversitesi Rektörlüğü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-50.pdf",
+   "publishedAt": "2026-12-31",
+   "levels": [],
+   "tags": [
+    "Sözleşmeli"
+   ]
+  },
   {
    "id": "rg:20261230-4-1",
    "source": "rg",
