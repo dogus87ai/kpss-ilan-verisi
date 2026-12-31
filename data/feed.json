@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T12:08:39.748Z",
+ "updatedAt": "2026-12-31T21:52:12.493Z",
  "items": [
   {
    "id": "rg:20261231-4-1",
@@ -1798,6 +1798,22 @@
    "tags": [
     "KPSS",
     "Cevaplar"
+   ]
+  },
+  {
+   "id": "osym:2026-kpss-ortaogretim-sinavi-sinav-sonuclari-aciklandi",
+   "source": "osym",
+   "kind": "sinav",
+   "title": "2026-KPSS Ortaöğretim Sınavı: Sınav Sonuçları Açıklandı",
+   "org": "ÖSYM",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-sinav-sonuclari-aciklandi",
+   "publishedAt": "2026-11-19",
+   "levels": [
+    "ortaogretim"
+   ],
+   "tags": [
+    "KPSS",
+    "Sonuç"
    ]
   },
   {
