@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:52:12.493Z",
+ "updatedAt": "2027-01-01T12:24:17.139Z",
  "items": [
   {
    "id": "rg:20261231-4-1",
@@ -1874,38 +1874,6 @@
    "tags": [
     "KPSS",
     "Sonuç"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı: Temel Soru Kitapçıkları ve Cevap Anahtarları Yayımlandı",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
-   "publishedAt": "2026-11-01",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "KPSS",
-    "Cevaplar"
-   ]
-  },
-  {
-   "id": "osym:2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-temel-soru-kitapciklari-ve-cevap-anahtarlari-10",
-   "source": "osym",
-   "kind": "sinav",
-   "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Temel Soru Kitapçıkları ve Cevap Anahtarları (% 10)",
-   "org": "ÖSYM",
-   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-temel-soru-kitapciklari-ve-cevap-anahtarlari-10",
-   "publishedAt": "2026-11-01",
-   "levels": [
-    "lisans"
-   ],
-   "tags": [
-    "KPSS",
-    "Cevaplar"
    ]
   }
  ]
